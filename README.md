@@ -48,6 +48,22 @@ Each quickstart project comes with its own README and setup instructions. Genera
 4. Set up your Claude API key as an environment variable
 5. Run the quickstart application
 
+## 🚀 Deploy to Railway
+
+This repository is configured for easy deployment to [Railway](https://railway.app), a modern deployment platform. Railway is particularly well-suited for the **Customer Support Agent** and **Financial Data Analyst** quickstarts.
+
+**Quick Deploy:**
+1. Fork this repository (if not already forked)
+2. Sign up for [Railway](https://railway.app)
+3. Create a new project from your GitHub repository
+4. Set the Root Directory to your chosen quickstart (e.g., `customer-support-agent`)
+5. Add your `ANTHROPIC_API_KEY` and other required environment variables
+6. Deploy!
+
+📖 **[Full Railway Deployment Guide](./RAILWAY.md)** - Detailed instructions for deploying each quickstart
+
+Each quickstart includes Railway configuration files (`railway.toml`, `railway.json`) and environment variable templates (`.env.example`) for streamlined deployment.
+
 ## Explore Further
 
 To deepen your understanding of working with Claude and the Claude API, check out these resources:

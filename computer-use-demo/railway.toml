@@ -1,0 +1,13 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Note: Computer Use Demo requires multiple ports (VNC, Streamlit, noVNC, HTTP)
+# Railway will expose the main Streamlit port (8501) by default
+# VNC features may not work without additional configuration
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
+
+# Railway will automatically detect and expose port 8501 (Streamlit)
+# Other ports (5900, 6080, 8080) may not be accessible
